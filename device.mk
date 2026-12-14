@@ -27,7 +27,7 @@ $(call inherit-product, device/sony/sm8550-common/common.mk)
 
 # Boot animation
 TARGET_SCREEN_HEIGHT := 2560
-TARGET_SCREEN_WIDTH := 1440
+TARGET_SCREEN_WIDTH := 1096
 
 # Device uses high-density artwork where available
 PRODUCT_AAPT_CONFIG := normal
